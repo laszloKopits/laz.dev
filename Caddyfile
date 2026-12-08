@@ -10,7 +10,7 @@ laz.dev {
 	redir /projects/null-results/img/claude-bias-summary.png /for-agents/img/claude-bias-summary.png permanent
 
 	@latest path /latest /latest/
-	redir @latest https://www.youtube.com/watch?v=8Rti4bdUYr8 302
+	redir @latest https://www.youtube.com/watch?v=L-4rADYH5Kc 302
 
 	handle /api/* {
 		reverse_proxy localhost:8000
