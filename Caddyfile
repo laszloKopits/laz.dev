@@ -38,3 +38,9 @@ laz.dev {
 		file_server
 	}
 }
+
+# www.laz.dev -> apex, path kept. Lets "www.laz.dev/latest" work and gets
+# Apple Notes/Messages to autolink it (they don't linkify a bare "laz.dev/...").
+www.laz.dev {
+	redir https://laz.dev{uri} permanent
+}
